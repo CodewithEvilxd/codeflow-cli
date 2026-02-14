@@ -1,0 +1,64 @@
+{
+  "name": "codeflow-cli",
+  "version": "1.0.1",
+  "description": "An intelligent planning layer CLI for AI coding agents - Plan your flow, code with confidence",
+  "main": "index.js",
+  "scripts": {
+    "dev": "ts-node src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "echo \"Tests not yet implemented\" && exit 0",
+    "type-check": "tsc --noEmit",
+    "clean": "if exist dist rmdir /s /q dist",
+    "prepublishOnly": "npm run clean && npm run build"
+  },
+  "keywords": [
+    "codeflow",
+    "ai",
+    "planning",
+    "cli",
+    "coding-agent",
+    "cursor",
+    "claude",
+    "openai",
+    "anthropic",
+    "development",
+    "automation",
+    "workflow",
+    "architecture"
+  ],
+  "author": "Nishant Gaurav <codewithevilxd@gmail.com>",
+  "license": "MIT",
+  "type": "commonjs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Codewithevilxd/codeflow-cli.git"
+  },
+  "devDependencies": {
+    "@types/node": "^25.2.0",
+    "nodemon": "^3.1.11",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.72.1",
+    "@types/dotenv": "^6.1.1",
+    "@types/fs-extra": "^11.0.4",
+    "chalk": "^5.6.2",
+    "commander": "^14.0.3",
+    "dotenv": "^17.2.3",
+    "fs-extra": "^11.3.3",
+    "glob": "^13.0.0",
+    "ignore": "^7.0.5",
+    "openai": "^6.17.0",
+    "ora": "^9.1.0"
+  },
+  "bin": {
+    "codeflow": "dist/index.js",
+    "cf": "dist/index.js"
+  },
+  "homepage": "https://github.com/Codewithevilxd/codeflow-cli#readme",
+  "bugs": {
+    "url": "https://github.com/Codewithevilxd/codeflow-cli/issues"
+  }
+}
